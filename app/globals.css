@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --deep-night: #1B2838;
+  --twilight: #2D4A6F;
+  --periwinkle: #7B9FCC;
+  --soft-fog: #B8CCE2;
+  --moon-glow: #E8EFF7;
+  --gold: #C4A66A;
+  --gold-light: #F5EDD8;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@keyframes bounce-slow {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(8px); }
+}
+
+.animate-bounce-slow {
+  animation: bounce-slow 2s ease-in-out infinite;
+}
