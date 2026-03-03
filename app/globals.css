@@ -16,11 +16,37 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Font utility classes since Tailwind can't access Next.js font vars directly */
+.font-display {
+  font-family: var(--font-nunito), sans-serif;
+}
+.font-body {
+  font-family: var(--font-cormorant), serif;
+}
+
 @keyframes bounce-slow {
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(8px); }
 }
-
 .animate-bounce-slow {
-  animation: bounce-slow 2s ease-in-out infinite;
+  animation: bounce-slow 2.5s ease-in-out infinite;
+}
+
+/* Pillow text shadow for hero title */
+.text-pillow {
+  text-shadow:
+    0 2px 8px rgba(0, 0, 0, 0.4),
+    0 0 40px rgba(184, 204, 226, 0.25),
+    0 0 80px rgba(123, 159, 204, 0.12);
+}
+
+/* Subtle glow for cards on hover */
+.glow-periwinkle:hover {
+  box-shadow: 0 0 24px rgba(123, 159, 204, 0.12);
+}
+.glow-gold {
+  box-shadow: 0 0 30px rgba(196, 166, 106, 0.08);
+}
+.glow-gold:hover {
+  box-shadow: 0 0 40px rgba(196, 166, 106, 0.15);
 }
